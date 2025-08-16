@@ -1,0 +1,127 @@
+  /* 🌟 Reset */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+
+  
+*{
+  margin: 0;
+  padding: 0;
+}
+
+nav{
+  position: fixed;
+  background: #ffffff;
+  width: 100%;
+  padding: 10px 0;
+  z-index: 12;
+}
+
+nav .menu{
+  max-width: 1250px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 0 20px;
+}
+
+.menu .logo a{
+  text-decoration: none;
+  color: #000000;
+  font-size: 34px;
+  font-weight: 600;
+}
+
+.menu ul{
+ display: inline-flex;
+}
+
+.menu ul li{
+  list-style-type: none;
+  margin: 7px;
+}
+
+.menu ul li a{
+  text-decoration: none;
+  color: #000000;
+  font-size: 18px;
+  font-weight: 500;
+  padding: 5px 10px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.menu ul li a:hover{
+  background: #000000;
+  color: #c6c6c6;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+
+  /* 🌟 Form Container */
+  .form-container {
+    max-width: 600px;   /* Form won’t stretch too wide */
+    margin: auto;       /* Center it */
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  }
+
+  .form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  /* 🌟 Form Fields */
+  .form-group {
+    display: flex;
+    flex-direction: column; /* Default: stacked on small screens */
+    margin-bottom: 15px;
+  }
+
+  .form-group label {
+    margin-bottom: 5px;
+    font-weight: bold;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+  }
+
+  /* 🌟 Buttons */
+  .form-container button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #333;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  .form-container button:hover {
+    background: #555;
+  }
+
+  /* 🌟 Responsive Layout: Side-by-side fields on larger screens */
+  @media (min-width: 600px) {
+    .form-row {
+      display: flex;
+      gap: 20px; /* space between inputs */
+    }
+    .form-row .form-group {
+      flex: 1; /* equal width */
+    }
+  }
